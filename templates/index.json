@@ -206,6 +206,19 @@
         "background_gradient": "",
         "text_color": ""
       }
+    },
+    "custom_liquid_gwlourd": {
+      "type": "custom-liquid",
+      "name": "Le Duo",
+      "settings": {
+        "full_width": true,
+        "remove_vertical_spacing": true,
+        "remove_horizontal_spacing": true,
+        "liquid": "{%- comment -%} Offre Le Duo Lourd : visible seulement si le pull est en stock et avant la date de fin. {%- endcomment -%}\n{%- assign dl_tee = all_products['t-shirt-350-grammes'] -%}\n{%- assign dl_pull = all_products['pull-classic-duo-lourd'] -%}\n{%- assign dl_fin = '2027-01-01 00:00:00 +0100' | date: '%s' | plus: 0 -%}\n{%- assign dl_now = 'now' | date: '%s' | plus: 0 -%}\n{%- if dl_now < dl_fin and dl_pull != blank -%}\n<link rel=\"stylesheet\" href=\"https://fonts.googleapis.com/css2?family=Archivo:ital,wght@0,500;0,700;1,900&display=swap\">\n<div class=\"gwdl\" id=\"le-duo-lourd\">\n  <div class=\"gwdl-in\">\n    <img class=\"gwdl-img\" src=\"https://cdn.shopify.com/s/files/1/0980/1724/7556/files/e-x-t-e-r-n-a-l_-i-m-a-g-e_-t-o_-i-m-a-g-e-ef35d1f4-d520-4dd0-b679-1777c1e4c58c.png?v=1797903468&width=1100\" alt=\"Le Duo Lourd : un t-shirt oversize noir et un pull à capuche blanc Grigny Wood, sur cintres\" width=\"1100\" height=\"1375\" loading=\"lazy\">\n    <div class=\"gwdl-txt\">\n      <h2 class=\"gwdl-title\">Offre limitée<br>fin d'année</h2>\n      <p class=\"gwdl-name\">Le Duo Lourd : 1 t-shirt premium + 1 pull</p>\n      <p class=\"gwdl-price\"><strong>{{ dl_tee.price | plus: dl_pull.price | money_without_currency }} €</strong> <span>le pack, jusqu'au 31 décembre 2026</span></p>\n      <p class=\"gwdl-sub\">Noir ou blanc, à toi de composer : la combinaison est libre, selon les disponibilités.</p>\n      <form class=\"gwdl-form\" action=\"/cart/add\" method=\"post\">\n        {%- assign dl_items = 't-shirt,pull' | split: ',' -%}\n        {%- for it in dl_items -%}\n          {%- if it == 'pull' -%}{%- assign p = dl_pull -%}{%- else -%}{%- assign p = dl_tee -%}{%- endif -%}\n          <label class=\"gwdl-field\">\n            <span>Ton {{ it }} : couleur et taille</span>\n            <select name=\"items[{{ forloop.index0 }}][id]\" required>\n              {%- for v in p.variants -%}\n                <option value=\"{{ v.id }}\"{% unless v.available %} disabled{% endunless %}{% if v.id == p.first_available_variant.id %} selected{% endif %}>{{ v.option1 }}, {{ v.option2 }}{% unless v.available %} (épuisé){% endunless %}</option>\n              {%- endfor -%}\n            </select>\n            <input type=\"hidden\" name=\"items[{{ forloop.index0 }}][quantity]\" value=\"1\">\n          </label>\n        {%- endfor -%}\n        <button class=\"gwdl-btn\" type=\"submit\">Ajouter le pack au panier</button>\n      </form>\n    </div>\n  </div>\n</div>\n<style>\n.gwdl{background:#FFFFFF;color:#111111;padding:0 24px 72px;box-sizing:border-box;font-family:'Archivo',system-ui,sans-serif;}\n.gwdl *{box-sizing:border-box;}\n.gwdl-in{max-width:1360px;margin:0 auto;display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:56px;align-items:center;}\n.gwdl-img{display:block;width:100%;height:auto;border:1.5px solid #111111;border-radius:14px;}\n.gwdl-title{font-family:'Archivo',system-ui,sans-serif;font-weight:900;font-style:italic;text-transform:uppercase;font-size:clamp(28px,4vw,52px);line-height:1;letter-spacing:-0.02em;color:#111111;margin:0 0 20px;}\n.gwdl-name{font-weight:700;font-size:19px;line-height:1.35;margin:0 0 12px;color:#111111;}\n.gwdl-price{margin:0 0 14px;font-size:16px;line-height:1.4;color:#444444;}\n.gwdl-price strong{font-weight:700;font-size:34px;color:#111111;margin-right:8px;}\n.gwdl-sub{margin:0 0 28px;font-weight:500;font-size:16px;line-height:1.5;color:#444444;max-width:48ch;}\n.gwdl-form{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:0;}\n.gwdl-field span{display:block;font-weight:700;font-size:14px;margin:0 0 8px;}\n.gwdl-field select{width:100%;height:50px;padding:0 14px;border:1.5px solid #111111;border-radius:12px;background:#FFFFFF;color:#111111;font:500 16px 'Archivo',system-ui,sans-serif;}\n.gwdl-btn{text-align:center;grid-column:1 / -1;min-height:54px;border:1.5px solid #111111;border-radius:999px;background:#F7A81B;color:#111111;font:italic 900 16px 'Archivo',system-ui,sans-serif;text-transform:uppercase;cursor:pointer;}\n.gwdl-btn:hover{background:#FFBB3D;}\n.gwdl-btn:focus-visible,.gwdl-field select:focus-visible{outline:3px solid #111111;outline-offset:3px;}\n@media(max-width:899px){.gwdl{padding:0 16px 48px;}.gwdl-in{grid-template-columns:minmax(0,1fr);gap:26px;}.gwdl-form{grid-template-columns:minmax(0,1fr);}}\n</style>\n{%- endif -%}\n",
+        "background": "",
+        "background_gradient": "",
+        "text_color": ""
+      }
     }
   },
   "order": [
@@ -217,6 +230,7 @@
     "custom_liquid_kx7JcM",
     "custom_liquid_yHzGix",
     "custom_liquid_gwduo",
+    "custom_liquid_gwlourd",
     "custom_liquid_rfCYj3",
     "custom_liquid_3cGWek",
     "custom_liquid_PxTDJL",
