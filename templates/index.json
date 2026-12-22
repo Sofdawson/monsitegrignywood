@@ -38,19 +38,6 @@
         "text_color": ""
       }
     },
-    "custom_liquid_gwpresse": {
-      "type": "custom-liquid",
-      "name": "Revue de presse",
-      "settings": {
-        "full_width": true,
-        "remove_vertical_spacing": true,
-        "remove_horizontal_spacing": true,
-        "liquid": "<link rel=\"stylesheet\" href=\"https://fonts.googleapis.com/css2?family=Archivo:ital,wght@0,500;0,700;1,900&display=swap\">\n\n<div class=\"gwx\">\n  <h2 class=\"gwx-title\">À lire, à voir</h2>\n  <div class=\"gwx-grid\">\n    <a class=\"gwx-card\" href=\"https://www.evasionfm.com/adriana-karembeu-a-etampes-pour-soutenir-les-femmes-victimes-de-violences-conjugales\" target=\"_blank\" rel=\"noopener\">\n      <span class=\"gwx-src\">Évasion FM · 2026</span>\n      <h3>Adriana Karembeu à la rencontre de Grignywood</h3>\n      <p>À Étampes, elle échange avec l'association et des femmes aidées par son projet de maisonnettes.</p>\n      <span class=\"gwx-more\">Lire l'article</span>\n    </a>\n    <a class=\"gwx-card\" href=\"https://www.france24.com/fr/%C3%A9missions/pas-2-quartier/20260524-omar-et-mounir-en-mission-contre-les-violences-conjugales\" target=\"_blank\" rel=\"noopener\">\n      <span class=\"gwx-src\">France 24 · 2026</span>\n      <h3>Omar et Mounir, les fondateurs, dans « Pas 2 Quartier »</h3>\n      <p>L'émission les suit à Grigny autour du projet Phénix, contre les violences conjugales.</p>\n      <span class=\"gwx-more\">Voir l'émission</span>\n    </a>\n    <a class=\"gwx-card\" href=\"http://africultures.com/si-les-jeunes-de-grignywood-etaient-au-pouvoir-14017/\" target=\"_blank\" rel=\"noopener\">\n      <span class=\"gwx-src\">Africultures · 2017</span>\n      <h3>Du concours de rap au studio new-yorkais</h3>\n      <p>Reportage sur le concours citoyen de Grignywood, avec un titre à enregistrer à New York.</p>\n      <span class=\"gwx-more\">Lire l'article</span>\n    </a>\n  </div>\n</div>\n\n<style>\n.gwx{background:#FFFFFF;color:#111111;padding:52px 24px 12px;box-sizing:border-box;font-family:'Archivo',system-ui,sans-serif;}\n.gwx *{box-sizing:border-box;}\n.gwx-title{font-family:'Archivo',system-ui,sans-serif;font-weight:900;font-style:italic;text-transform:uppercase;text-align:center;color:#111111;font-size:clamp(22px,3.4vw,38px);line-height:1.05;letter-spacing:-0.015em;margin:0 0 36px;}\n.gwx-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;max-width:1320px;margin:0 auto;}\n.gwx-card{display:flex;flex-direction:column;align-items:flex-start;padding:24px 22px;border:1.5px solid #111111;border-radius:14px;background:#FFFFFF;color:#111111;text-decoration:none;transition:background .25s ease;}\n.gwx-card:hover,.gwx-card:focus-visible{background:#FFF6E3;}\n.gwx-src{font-weight:700;font-size:13px;line-height:1.3;color:#5A5A5A;margin:0 0 12px;}\n.gwx-card h3{font-family:'Archivo',system-ui,sans-serif;font-weight:900;font-style:italic;text-transform:uppercase;font-size:clamp(17px,1.5vw,21px);line-height:1.15;letter-spacing:-0.015em;color:#111111;margin:0 0 10px;text-wrap:balance;}\n.gwx-card p{font-weight:500;font-size:15px;line-height:1.5;color:#444444;margin:0 0 18px;}\n.gwx-more{margin-top:auto;font-weight:700;font-size:14px;color:#111111;text-decoration:underline;text-decoration-color:#F7A81B;text-decoration-thickness:2px;text-underline-offset:4px;}\n@media(max-width:899px){\n  .gwx{padding:38px 16px 8px;}\n  .gwx-title{margin:0 0 24px;}\n  .gwx-grid{grid-template-columns:1fr;gap:12px;}\n  .gwx-card{padding:20px 18px;border-radius:12px;}\n}\n</style>",
-        "background": "",
-        "background_gradient": "",
-        "text_color": ""
-      }
-    },
     "custom_liquid_9bAJEx": {
       "type": "custom-liquid",
       "name": "Custom Liquid",
@@ -207,6 +194,19 @@
         "text_color": ""
       }
     },
+    "custom_liquid_gwpresse": {
+      "type": "custom-liquid",
+      "name": "Revue de presse",
+      "settings": {
+        "full_width": true,
+        "remove_vertical_spacing": true,
+        "remove_horizontal_spacing": true,
+        "liquid": "<link rel=\"stylesheet\" href=\"https://fonts.googleapis.com/css2?family=Archivo:ital,wght@0,500;0,700;1,900&display=swap\">\n\n<div class=\"gwx\">\n  <h2 class=\"gwx-title\">À lire, à voir</h2>\n  <div class=\"gwx-grid\">\n    <a class=\"gwx-card\" href=\"https://www.evasionfm.com/adriana-karembeu-a-etampes-pour-soutenir-les-femmes-victimes-de-violences-conjugales\" target=\"_blank\" rel=\"noopener\">\n      <span class=\"gwx-src\">Évasion FM · 2026</span>\n      <h3>Adriana Karembeu à la rencontre de Grignywood</h3>\n      <p>À Étampes, elle échange avec l'association et des femmes aidées par son projet de maisonnettes.</p>\n      <span class=\"gwx-more\">Lire l'article</span>\n    </a>\n    <a class=\"gwx-card\" href=\"https://www.france24.com/fr/%C3%A9missions/pas-2-quartier/20260524-omar-et-mounir-en-mission-contre-les-violences-conjugales\" target=\"_blank\" rel=\"noopener\">\n      <span class=\"gwx-src\">France 24 · 2026</span>\n      <h3>Omar et Mounir, les fondateurs, dans « Pas 2 Quartier »</h3>\n      <p>L'émission les suit à Grigny autour du projet Phénix, contre les violences conjugales.</p>\n      <span class=\"gwx-more\">Voir l'émission</span>\n    </a>\n    <a class=\"gwx-card\" href=\"http://africultures.com/si-les-jeunes-de-grignywood-etaient-au-pouvoir-14017/\" target=\"_blank\" rel=\"noopener\">\n      <span class=\"gwx-src\">Africultures · 2017</span>\n      <h3>Du concours de rap au studio new-yorkais</h3>\n      <p>Reportage sur le concours citoyen de Grignywood, avec un titre à enregistrer à New York.</p>\n      <span class=\"gwx-more\">Lire l'article</span>\n    </a>\n  </div>\n</div>\n\n<style>\n.gwx{background:#FFFFFF;color:#111111;padding:52px 24px 12px;box-sizing:border-box;font-family:'Archivo',system-ui,sans-serif;}\n.gwx *{box-sizing:border-box;}\n.gwx-title{font-family:'Archivo',system-ui,sans-serif;font-weight:900;font-style:italic;text-transform:uppercase;text-align:center;color:#111111;font-size:clamp(22px,3.4vw,38px);line-height:1.05;letter-spacing:-0.015em;margin:0 0 36px;}\n.gwx-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;max-width:1320px;margin:0 auto;}\n.gwx-card{display:flex;flex-direction:column;align-items:flex-start;padding:24px 22px;border:1.5px solid #111111;border-radius:14px;background:#FFFFFF;color:#111111;text-decoration:none;transition:background .25s ease;}\n.gwx-card:hover,.gwx-card:focus-visible{background:#FFF6E3;}\n.gwx-src{font-weight:700;font-size:13px;line-height:1.3;color:#5A5A5A;margin:0 0 12px;}\n.gwx-card h3{font-family:'Archivo',system-ui,sans-serif;font-weight:900;font-style:italic;text-transform:uppercase;font-size:clamp(17px,1.5vw,21px);line-height:1.15;letter-spacing:-0.015em;color:#111111;margin:0 0 10px;text-wrap:balance;}\n.gwx-card p{font-weight:500;font-size:15px;line-height:1.5;color:#444444;margin:0 0 18px;}\n.gwx-more{margin-top:auto;font-weight:700;font-size:14px;color:#111111;text-decoration:underline;text-decoration-color:#F7A81B;text-decoration-thickness:2px;text-underline-offset:4px;}\n@media(max-width:899px){\n  .gwx{padding:38px 16px 8px;}\n  .gwx-title{margin:0 0 24px;}\n  .gwx-grid{grid-template-columns:1fr;gap:12px;}\n  .gwx-card{padding:20px 18px;border-radius:12px;}\n}\n</style>",
+        "background": "",
+        "background_gradient": "",
+        "text_color": ""
+      }
+    },
     "custom_liquid_tgwLYH": {
       "type": "custom-liquid",
       "name": "Custom Liquid",
@@ -224,7 +224,6 @@
   "order": [
     "image_with_text_overlay_B9LLKa",
     "custom_liquid_dPgtik",
-    "custom_liquid_gwpresse",
     "custom_liquid_9bAJEx",
     "custom_liquid_pLw9H3",
     "custom_liquid_LxwRcf",
@@ -237,6 +236,7 @@
     "custom_liquid_7w36ih",
     "custom_liquid_JzRMgH",
     "custom_liquid_fiFMRR",
+    "custom_liquid_gwpresse",
     "custom_liquid_tgwLYH"
   ]
 }
