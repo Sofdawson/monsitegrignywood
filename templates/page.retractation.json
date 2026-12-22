@@ -1,0 +1,26 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "custom-liquid",
+      "name": "Formulaire de rétractation",
+      "settings": {
+        "full_width": true,
+        "remove_vertical_spacing": true,
+        "remove_horizontal_spacing": true,
+        "liquid": "<link rel=\"stylesheet\" href=\"https://fonts.googleapis.com/css2?family=Archivo:ital,wght@0,500;0,700;1,900&display=swap\">\n<div class=\"gwz\">\n  <h1 class=\"gwz-title\">Renoncer au contrat</h1>\n  {%- form 'contact', id: 'gw-retractation' -%}\n    {%- if form.posted_successfully? -%}\n      <p class=\"gwz-ok\" role=\"status\"><strong>Ta demande de rétractation est bien envoyée.</strong><br>Nous t'envoyons une confirmation par e-mail avec l'adresse de retour.</p>\n    {%- else -%}\n      <p>Tu as 14 jours après la réception de ta commande pour changer d'avis, sans donner de raison. Remplis ce formulaire, puis confirme. Les conditions sont sur la page <a href=\"/pages/retours\">Retours et remboursements</a>.</p>\n      {%- if form.errors -%}<p class=\"gwz-err\" role=\"alert\">L'envoi n'a pas marché. Vérifie ton adresse e-mail et réessaie.</p>{%- endif -%}\n      <input type=\"hidden\" name=\"contact[Objet]\" value=\"RETRACTATION - demande client\">\n      <label>Nom et prénom<input type=\"text\" name=\"contact[name]\" autocomplete=\"name\" required></label>\n      <label>E-mail utilisé pour la commande<input type=\"email\" name=\"contact[email]\" autocomplete=\"email\" required></label>\n      <label>Numéro de commande<input type=\"text\" name=\"contact[Numéro de commande]\" required></label>\n      <label>Articles concernés (laisse vide pour toute la commande)<textarea name=\"contact[Articles concernés]\" rows=\"3\"></textarea></label>\n      <input type=\"hidden\" name=\"contact[body]\" value=\"Je vous informe que je me rétracte du contrat portant sur la commande indiquée dans ce formulaire.\">\n      <button type=\"submit\">Confirmer la rétractation</button>\n    {%- endif -%}\n  {%- endform -%}\n</div>\n<style>\n.gwz{max-width:640px;margin:0 auto;padding:56px 20px 72px;box-sizing:border-box;font-family:'Archivo',system-ui,sans-serif;color:#111111;font-size:16px;line-height:1.55;}\n.gwz *{box-sizing:border-box;}\n.gwz-title{font-family:'Archivo',system-ui,sans-serif;font-weight:900;font-style:italic;text-transform:uppercase;font-size:clamp(26px,4vw,40px);line-height:1.05;margin:0 0 20px;}\n.gwz p{margin:0 0 24px;}\n.gwz a{text-decoration:underline;}\n.gwz label{display:block;font-weight:700;font-size:15px;margin:0 0 18px;}\n.gwz input:not([type=hidden]),.gwz textarea{display:block;width:100%;margin-top:8px;padding:13px 14px;border:1.5px solid #111111;border-radius:12px;background:#FFFFFF;color:#111111;font:500 16px 'Archivo',system-ui,sans-serif;}\n.gwz button{text-align:center;width:100%;min-height:54px;border:1.5px solid #111111;border-radius:999px;background:#F7A81B;color:#111111;font:italic 900 16px 'Archivo',system-ui,sans-serif;text-transform:uppercase;cursor:pointer;}\n.gwz button:focus-visible,.gwz input:focus-visible,.gwz textarea:focus-visible{outline:3px solid #111111;outline-offset:3px;}\n.gwz-ok{padding:18px;border:1.5px solid #2E7D32;border-radius:12px;}\n.gwz-err{padding:14px;border:1.5px solid #B3261E;border-radius:12px;color:#B3261E;}\n</style>\n"
+      }
+    }
+  },
+  "order": [
+    "main"
+  ]
+}

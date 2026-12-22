@@ -48,7 +48,7 @@
           "type": "text",
           "settings": {
             "title": "À propos",
-            "content": "<p>Grignywood est né d’une association qui agit à Grigny depuis plus de vingt ans. Les bénéfices des ventes financent des projets solidaires.</p><p><a href=\"/pages/retours\">Retours et remboursements</a></p>",
+            "content": "<p>Grignywood est né d’une association qui agit à Grigny depuis plus de vingt ans. Les bénéfices des ventes financent des projets solidaires.</p><p><a href=\"/pages/retours\">Retours et remboursements</a></p><p><a href=\"/pages/retractation\">Renoncer au contrat ici</a></p>",
             "enable_follow_on_shop": true
           }
         }
