@@ -20,18 +20,10 @@
             "text": "Paiement 100% sécurisé",
             "url": ""
           }
-        },
-        "message": {
-          "type": "message",
-          "settings": {
-            "text": "Satisfait ou remboursé",
-            "url": ""
-          }
         }
       },
       "block_order": [
-        "message_acmrqp",
-        "message"
+        "message_acmrqp"
       ],
       "settings": {
         "enable_sticky": false,
